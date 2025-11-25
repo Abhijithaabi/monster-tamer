@@ -1,0 +1,12 @@
+{
+  "name": "monster-tamer",
+  "version": "1.0.0",
+  "description": "Monster Tamer Phaser Game",
+  "private": true,
+  "scripts": {
+    "deploy": "gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  }
+}
