@@ -1,0 +1,25 @@
+{
+  "name": "monster-tamer",
+  "version": "1.0.0",
+  "description": "Monster Tamer Phaser Game",
+  "private": true,
+  "scripts": {
+    "deploy": "gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abhijithaabi/monster-tamer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Abhijithaabi/monster-tamer/issues"
+  },
+  "homepage": "https://github.com/Abhijithaabi/monster-tamer#readme"
+}
